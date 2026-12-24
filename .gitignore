@@ -1,0 +1,5 @@
+*.jpg
+!photos/*.jpg
+start.bat
+Thumbs.db
+Desktop.ini
